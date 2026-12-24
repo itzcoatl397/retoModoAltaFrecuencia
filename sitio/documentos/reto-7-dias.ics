@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Modo Alta Frecuencia//Reto 7 dias//ES
+BEGIN:VEVENT
+UID:reto-7-dias-2027-01@modoaltafrecuencia
+DTSTAMP:20261222T120000Z
+DTSTART:20270112T020000Z
+DTEND:20270112T030000Z
+RRULE:FREQ=DAILY;COUNT=7
+SUMMARY:Reto de 7 Días de Creación Consciente
+DESCRIPTION:Sesión en vivo por Zoom con Kisco Gómez. El enlace está en el grupo de WhatsApp.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:El Reto empieza en 30 minutos
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

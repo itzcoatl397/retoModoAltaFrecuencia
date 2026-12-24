@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tu siguiente paso · Modo Alta Frecuencia</title>
+  <meta name="description" content="21 días para integrar el Método MAF en tu vida.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="imagenes/logo/icono.png">
+  <link rel="apple-touch-icon" href="imagenes/logo/icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<main>
+<section class="dark band"><div class="w c">
+  <p class="pre">Solo para quienes terminaron el Reto</p>
+  <h1>Tu siguiente paso para <span class="hl">sostener tu alta frecuencia</span></h1>
+  <p class="lead">Ya tienes tu propósito, tu mapa de vida y tu plan de acción. Ahora los llevas a la práctica con tus 21 días de integración del Método MAF.</p>
+</div></section>
+
+<section class="band soft"><div class="w">
+  <h2 class="c">Así funcionan tus 21 días</h2>
+  <div class="card"><ul class="ck"><li>Una práctica al día, a la hora que tú elijas.</li><li>Recursos para avanzar por tu cuenta, sin sesiones en vivo.</li><li>Un mismo objetivo: fortalecer tu propósito, tu disciplina, tu enfoque y tus hábitos de creación consciente.</li></ul></div>
+  <a class="btn" href="#" data-link="linkIntegracion" data-sin-link="Hola, terminé el Reto. ¿Me compartes el acceso a los 21 días de integración?">EMPEZAR MIS 21 DÍAS&nbsp;→</a>
+</div></section>
+
+<!-- Mentoría, seminario y sesión de claridad: ocultos hasta definir los productos (mostrarProductos en js/config.js) -->
+<section class="band" data-productos hidden><div class="w">
+  <div class="g2 igual">
+    <div class="card"><span class="tag">Personal</span><h3>Mentoría MAF Sprint 30</h3><ul class="ck"><li>30 días de mentoría con Kisco Gómez</li><li>Con el Método MAF, para llevar tu meta de la intención a la acción</li></ul><p class="precio" data-txt="precioMentoria"></p></div>
+    <div class="card"><span class="tag">Grupal</span><h3>Seminario de activación de la glándula pineal</h3><ul class="ck"><li>En grupo, por Zoom</li><li>Próxima fecha por confirmar</li></ul><p class="precio" data-txt="precioSeminario"></p></div>
+  </div>
+  <h2 class="c sep">Agenda tu sesión de claridad gratis (20 min)</h2>
+  <form class="form" data-form="sesion">
+      <label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required>
+      <label for="whatsapp">WhatsApp</label><div class="tel"><select id="lada" name="lada" aria-label="Código de país"></select><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Tu número" required></div>
+      <label for="meta">¿Qué te gustaría lograr en los próximos 3 meses?</label><input id="meta" name="meta" placeholder="Tu meta" required>
+      <label for="interes">¿Qué te interesa más?</label><select id="interes" name="interes" required><option value="" disabled selected>Elige una opción</option><option>Mentoría MAF Sprint 30</option><option>Seminario de glándula pineal</option><option>Aún no sé, quiero orientación</option></select>
+      <fieldset><legend>Elige un día</legend><div class="ops" id="dias-sesion"></div></fieldset>
+      <fieldset><legend>Elige una hora (centro de México)</legend><div class="ops" id="horas-sesion"></div></fieldset>
+      <button class="btn fijo" type="submit">AGENDAR MI SESIÓN&nbsp;→</button>
+      <p class="priv">Kisco te confirma por WhatsApp. Al enviar aceptas el <a href="privacidad.html">aviso de privacidad</a>.</p>
+  </form>
+</div></section>
+</main>
+
+<footer>Modo Alta Frecuencia · Kisco Gómez · Práctica de bienestar y desarrollo personal. No sustituye atención médica ni psicológica.<br><a href="privacidad.html">Aviso de privacidad</a></footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
