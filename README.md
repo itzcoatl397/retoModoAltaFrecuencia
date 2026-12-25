@@ -37,7 +37,7 @@ Usa exactamente estos nombres. El logo, las fotos de Kisco y las portadas ya est
 | `imagenes/coach/` | `coach-1.jpg`, `coach-2.jpg` | 800 x 1000, vertical |
 | `imagenes/portadas/` | `vsl-visualizacion.jpg`, `vsl-reto.jpg`, `grabacion.jpg` | 1280 x 720 |
 | `imagenes/testimonios/` | capturas, con permiso de la persona | libre |
-| `videos/` | `vsl-visualizacion.mp4` (60 s), `vsl-reto.mp4` (2 min) | 1280 x 720, MP4 H.264 |
+| `videos/` | `vsl-visualizacion.mp4` (ya puesto), `vsl-reto.mp4` (2 min) | 1280 x 720, MP4 H.264 |
 | `videos/grabaciones/` | `dia-1.mp4` a `dia-7.mp4` | 1280 x 720 |
 | `videos/testimonios/` | videos de alumnos, con permiso | libre |
 | `audios/` | `visualizacion-limon.mp3` | MP3 |
