@@ -12,7 +12,7 @@ const CONFIG = {
 
   // --- Reto ---
   nombreReto: "Reto de 7 Días de Creación Consciente",
-  precio: "$1,060 MXN",
+  precio: "$1,049 MXN",
   precioUsd: "47 USD",
   inicioReto: "2027-01-11",        // año-mes-día del Día 1
   hora: "8:00 p.m. (centro de México)",
