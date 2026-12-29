@@ -1,0 +1,6 @@
+# Configuración de modoaltafrecuencia.com. En su proyecto de Netlify, el
+# Base directory debe ser "pagina-principal"; si no, se usaría el netlify.toml
+# de la raíz, que es el del embudo.
+[build]
+  publish = "."
+  command = ""
